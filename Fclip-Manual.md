@@ -20,7 +20,7 @@ The following commands are available:
 * [`stash`](#stash-command) – temporarily save and restore the clipboard's contents
 * [`status`](#status-command) – show info about the clipboard
 
-## `add` command
+### `add` command
 ```fclip add [-r] [<files>...]```
 
 This command adds one or more file paths to the clipboard. The paths remain in the clipboard until manually
@@ -32,12 +32,12 @@ such directories will be processed recursively when the [`foreach`](#each-comman
 If no file paths are specified as arguments, a list of paths is expected on the standard input, one file
 per line.
 
-## `clear` command
+### `clear` command
 ```fclip clear```
 
 Removes all file paths from the clipboard.
 
-## `each` command
+### `each` command
 ```fclip (each | foreach | for-each) [-apFDL] [-c <cmd>] [<base-dir>]```
 
 Performs actions for each path in the clipboard. The actions are performed recursively on contents of
@@ -70,7 +70,7 @@ Options:
 
 Note that the options `-F`, `-D`, `-L` can be combined. For example, `-FD` will process regular files and directories, but not symlinks.
 
-## `ls` command
+### `ls` command
 ```fclip (list | ls) [-a] [<dir>]```
 
 List all files in the directory `<dir>`, indicating the state of each of the files as follows:
@@ -83,12 +83,12 @@ List all files in the directory `<dir>`, indicating the state of each of the fil
 
 The `-a` (`--all`) option shows hidden files.
 
-## `help` command
+### `help` command
 ```fclip help [<command>]```
 
 Display help information about a command.
 
-## `rm` command
+### `rm` command
 ```fclip (remove | rm) [-r] [<files>...]```
 
 Removes one or more file paths from the clipboard. If no paths are specified as arguments, a list of paths
@@ -97,7 +97,7 @@ is expected on the standard input, one file per line.
 If the `-r` (`--recursive`) option is given, directories will be removed including their contents. Note that
 this option is not necessary for removing directories added with `fclip add -r`.
 
-## `stash` command
+### `stash` command
 ```fclip stash [ push | pop [<id>] | drop [<id>] | list | clear ]```
 
 This is a family of commands that manipulate the stack of saved clipboard states (‘stashes’):
@@ -120,7 +120,7 @@ This is a family of commands that manipulate the stack of saved clipboard states
 * `stash clear`  
   Removes all stashes.
 
-## `status` command
+### `status` command
 ```fclip status```
 
 Shows info about the clipboard. If the clipboard contains some files, the path to the directory containing

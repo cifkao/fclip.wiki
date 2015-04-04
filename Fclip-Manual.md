@@ -42,7 +42,7 @@ Removes all file paths from the clipboard.
 
 Performs actions for each path in the clipboard. The actions are performed recursively on contents of
 directories with the ‘recursive’ flag (added with `-r`). If a `base-dir` is specified, only files in that
-directory are processed.
+directory are included.
 
 Options:
 * `-c <cmd>`, `--exec <cmd>`  
@@ -68,7 +68,7 @@ Options:
 * `-L`, `--links`  
   Only process symlinks.
 
-Note that the options `-F`, `-D`, `-L` can be combined. For example, `-FD` will process regular files and directories, but not symlinks.
+Note that the options `-F`, `-D`, `-L` can be combined. For example, `-FD` will include regular files and directories, but not symlinks or other special files.
 
 ### `ls` command
 ```fclip (list | ls) [-a] [<dir>]```
@@ -103,7 +103,7 @@ this option is not necessary for removing directories added with `fclip add -r`.
 This is a family of commands that manipulate the stack of saved clipboard states (‘stashes’):
 * `stash [push]`  
   Stashes away the current state of the clipboard. The state gets pushed onto the top of the stack, becoming
-  stash #0.
+  stash #0. After executing this command, the clipboard will be empty.
 
 * `stash pop [<id>]`  
   Restores the stash with the given number. If no `id` is given, the most recent stash (#0) is restored.

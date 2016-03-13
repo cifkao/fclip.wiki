@@ -74,8 +74,8 @@ Note that the options `-F`, `-D`, `-L` can be combined. For example, `-FD` will 
 ```fclip (list | ls) [-a] [<dir>]```
 
 List all files in the directory `<dir>`, indicating the state of each of the files as follows:
-* `[-]` – The file is in the clipboard.
-* `[+]` – The file is in the clipboard and is marked as ‘recursive’.
+* `[+]` – The file is in the clipboard.
+* `[*]` – The file is in the clipboard and is marked as ‘recursive’.
 * `[^]` – The file is in the clipboard because of one of its parent directories is marked as ‘recursive’.
 * `[>]` – The file is a directory that is not in the clipboard, but some of the files under that
   directory are.
